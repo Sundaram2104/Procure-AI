@@ -1,0 +1,2 @@
+# root-level ignore; each app also has its own more specific .gitignore
+.DS_Store
